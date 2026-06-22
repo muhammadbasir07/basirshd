@@ -1,0 +1,8 @@
+body { font-family: 'Segoe UI', Arial, sans-serif; line-height: 1.7; color: #334155; padding: 40px; max-width: 850px; margin: auto; background-color: #ffffff; }
+.bab-tag { font-size: 13px; text-transform: uppercase; color: #64748b; letter-spacing: 1px; margin-bottom: 6px; font-weight: 600; }
+h2 { font-size: 26px; color: #0f172a; margin-bottom: 25px; padding-bottom: 12px; border-bottom: 2px solid #e2e8f0; font-weight: 700; }
+.hadis-card { background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 25px; margin-top: 20px; box-shadow: 0 1px 4px rgba(0,0,0,0.03); }
+.arabic { font-family: 'Traditional Arabic', 'Times New Roman', serif; font-size: 25px; text-align: right; direction: rtl; line-height: 2.1; color: #0f172a; margin-bottom: 20px; font-weight: normal; word-spacing: 2px; }
+.translation { font-size: 15px; color: #334155; text-align: justify; }
+.translation strong { color: #0f172a; }
+p { text-align: justify; margin-bottom: 16px; }
